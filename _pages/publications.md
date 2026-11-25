@@ -18,6 +18,8 @@ nav_order: 2
 
 ### Preprints
 
+##### 2026
+
 - **A line search proximal subgradient method for nonconvex stochastic optimization**\
   <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén\
   Optimization Online preprint, 2026\
@@ -32,6 +34,8 @@ nav_order: 2
   <u>Felipe Atenas</u>, Minh N. Dao, Matthew K. Tam, and David Torregrosa-Belén\
   *arXiv preprint* arXiv:2610.23518, 2026\
   [<a href="https://doi.org/10.48550/arXiv.2610.23518">preprint</a>]
+
+##### 2025
 
 - **Splitting methods for nonconvex optimisation: convergence and saddle point avoidance through shadow sequences**
   <u>Felipe Atenas</u>\
