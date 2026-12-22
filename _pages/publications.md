@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Research
-description: Publications (and preprints) in reverse chronological order. 
+description: Publications and preprints. 
 nav: true
 nav_order: 2
 ---
