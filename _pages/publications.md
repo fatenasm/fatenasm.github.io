@@ -64,6 +64,50 @@ nav_order: 2
 
 #### <u>Maximally monotone operator splitting/Convex proximal splitting methods</u>
 
+<ul>
+  <li style="list-style-type: '[arXiv] ';">
+    <strong>Primal-dual line search for splitting algorithms beyond Lipschitz continuity</strong><br>
+    <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán<br>
+    <em>arXiv preprint</em> arXiv:2611.37894, 2026<br>
+    [<a href="https://arxiv.org/abs/2611.37894">preprint</a>]
+  </li>
+
+  <li style="list-style-type: '[arXiv] ';">
+    <strong>Primal-dual forward-reflected splitting with linesearch for distributed min-max problems under local Lipschitz smoothness</strong><br>
+    <u>Felipe Atenas</u>, Minh N. Dao, Matthew K. Tam, and David Torregrosa-Belén<br>
+    <em>arXiv preprint</em> arXiv:2610.23518, 2026<br>
+    [<a href="https://doi.org/10.48550/arXiv.2610.23518">preprint</a>]
+  </li>
+
+  <li style="list-style-type: '[arXiv] ';">
+    <strong>Linear convergence of relocated fixed-point iterations</strong><br>
+    <u>Felipe Atenas</u>, Farhana Ahmed Simi, and Matthew K Tam<br>
+    <em>arXiv preprint</em> arXiv:2512.12954, 2025<br>
+    [<a href="https://arxiv.org/abs/2512.12954">preprint</a>]
+  </li>
+
+  <li style="list-style-type: '[OJMO] ';">
+    <strong>Variable stepsize distributed forward-backward splitting methods as relocated fixed-point iterations</strong><br>
+    <u>Felipe Atenas</u>, Minh N Dao, and Matthew K Tam<br>
+    <em>arXiv preprint</em> arXiv:2601.15531, 2026 (accepted for publication in OJMO)<br>
+    [<a href="https://arxiv.org/abs/2601.15531">preprint</a>]
+  </li>
+
+  <li style="list-style-type: '[SIOPT] ';">
+    <strong>Relocated fixed-point iterations with applications to variable stepsize resolvent splitting</strong><br>
+    <u>Felipe Atenas</u>, Heinz H Bauschke, Minh N Dao, and Matthew K Tam<br>
+    <em>SIAM Journal on Optimization</em>, 36(3), 1297-1325, 2026<br>
+    [<a href="https://doi.org/10.1137/25M1776810">publication</a>] [<a href="https://epubs.siam.org/eprint/K2YAHQPJPRXFSZAQUGWD/full">ePrint (free access)</a>] [<a href="https://doi.org/10.48550/arXiv.2507.07428">preprint</a>]
+  </li>
+
+  <li style="list-style-type: '[JOGO] ';">
+    <strong>A distributed proximal splitting method with linesearch for locally Lipschitz gradients</strong><br>
+    <u>Felipe Atenas</u>, Minh N Dao, and Matthew K Tam<br>
+    <em>Journal of Global Optimization</em>, 2025<br>
+    [<a href="https://doi.org/10.1007/s10898-025-01544-y">publication</a>] [<a href="https://arxiv.org/abs/2410.15583">preprint</a>]
+  </li>
+</ul>
+
 - **Primal-dual line search for splitting algorithms beyond Lipschitz continuity**\
   <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán\
   *arXiv preprint* arXiv:2611.37894, 2026\
