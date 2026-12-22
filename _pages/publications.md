@@ -38,6 +38,11 @@ nav_order: 2
     <i>MATRIX Annals</i>, 2026<br>
     [<a href="https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2025/2025_Lindstrom/Alcantara.pdf">pre-publication</a>] [<a href="https://arxiv.org/abs/2504.07364">preprint</a>]
 
+- <strong>Understanding the Douglas–Rachford splitting method through the lenses of Moreau-type envelopes</strong><br>
+   <u>Felipe Atenas</u><br>
+    <i>Computational Optimization and Applications</i> 90, 881–910, 2025<br>
+    [<a href="https://doi.org/10.1007/s10589-024-00646-9">publication</a>] [<a href="https://arxiv.org/abs/2303.16394">preprint</a>]<br>
+
 #### Convex proximal splitting/Monotone operator splitting
 
 - **Primal-dual line search for splitting algorithms beyond Lipschitz continuity**\
@@ -60,36 +65,32 @@ nav_order: 2
   *arXiv preprint* arXiv:2601.15531, 2026 (accepted for publication in OJMO)\
   [<a href="https://arxiv.org/abs/2601.15531">preprint</a>]
 
-### Model-based optimisation methods
-
-### Publications
-
-<ol reversed class="double-spaced-list">
-  <li> </li>
-  <li><strong>Relocated fixed-point iterations with applications to variable stepsize resolvent splitting</strong><br>
+- <strong>Relocated fixed-point iterations with applications to variable stepsize resolvent splitting</strong><br>
    <u>Felipe Atenas</u>, Heinz H Bauschke, Minh N Dao, and Matthew K Tam<br>
     <i>SIAM Journal on Optimization</i>, 36(3), 1297-1325, 2026<br>
-    [<a href="https://doi.org/10.1137/25M1776810">publication</a>] [<a href="https://epubs.siam.org/eprint/K2YAHQPJPRXFSZAQUGWD/full">ePrint (free access)</a>] [<a href="https://doi.org/10.48550/arXiv.2507.07428">preprint</a>]<br>  </li>
-  <li><strong>A distributed proximal splitting method with linesearch for locally Lipschitz gradients</strong><br>
+    [<a href="https://doi.org/10.1137/25M1776810">publication</a>] [<a href="https://epubs.siam.org/eprint/K2YAHQPJPRXFSZAQUGWD/full">ePrint (free access)</a>] [<a href="https://doi.org/10.48550/arXiv.2507.07428">preprint</a>]<br>
+
+- <strong>A distributed proximal splitting method with linesearch for locally Lipschitz gradients</strong><br>
    <u>Felipe Atenas</u>, Minh N Dao, and Matthew K Tam<br> 
     <i>Journal of Global Optimization</i>, 2025<br>
-    [<a href="https://doi.org/10.1007/s10898-025-01544-y">publication</a>] [<a href="https://arxiv.org/abs/2410.15583">preprint</a>]<br></li>
-  <li><strong>Understanding the Douglas–Rachford splitting method through the lenses of Moreau-type envelopes</strong><br>
-   <u>Felipe Atenas</u><br>
-    <i>Computational Optimization and Applications</i> 90, 881–910, 2025<br>
-    [<a href="https://doi.org/10.1007/s10589-024-00646-9">publication</a>] [<a href="https://arxiv.org/abs/2303.16394">preprint</a>]<br></li>
-  <li><strong>Weak convexity and approximate subdifferentials</strong><br>
+    [<a href="https://doi.org/10.1007/s10898-025-01544-y">publication</a>] [<a href="https://arxiv.org/abs/2410.15583">preprint</a>]<br>
+
+### Model-based optimisation methods
+
+- <strong>Weak convexity and approximate subdifferentials</strong><br>
    Wim van Ackooij, <u>Felipe Atenas</u>, and Claudia Sagastizábal<br>
     <i>Journal of Optimization Theory and Applications</i> 203, 1686–1709, 2024<br>
-    [<a href="https://doi.org/10.1007/s10957-024-02551-x">publication</a>] [<a href="https://optimization-online.org/?p=25318">preprint</a>]<br></li>
-  <li><strong>A unified analysis of descent sequences in weakly convex optimization, including convergence rates for bundle methods</strong><br>
+    [<a href="https://doi.org/10.1007/s10957-024-02551-x">publication</a>] [<a href="https://optimization-online.org/?p=25318">preprint</a>]<br>
+
+- <strong>A unified analysis of descent sequences in weakly convex optimization, including convergence rates for bundle methods</strong><br>
    <u>Felipe Atenas</u>, Claudia Sagastizábal, Paulo JS Silva, and Mikhail Solodov <br>
     <i>SIAM Journal on Optimization</i> 33(1), 89-115, 2023<br>
-    [<a href="https://doi.org/10.1137/21M1465445">publication</a>] [<a href="https://optimization-online.org/?p=18426">preprint</a>]<br></li>
-  <li><strong>A bundle-like progressive hedging algorithm</strong><br>
+    [<a href="https://doi.org/10.1137/21M1465445">publication</a>] [<a href="https://optimization-online.org/?p=18426">preprint</a>]<br>
+
+- <strong>A bundle-like progressive hedging algorithm</strong><br>
    <u>Felipe Atenas</u> and Claudia Sagastizábal<br>
     <i>Journal of Convex Analysis</i>, 30(2), 453-479, 2023<br>
-    [<a href="https://www.heldermann.de/JCA/JCA30/JCA302/jca30027.htm">publication</a>] [<a href="https://hal.science/hal-03738298/document">preprint</a>]<br></li></ol>
+    [<a href="https://www.heldermann.de/JCA/JCA30/JCA302/jca30027.htm">publication</a>] [<a href="https://hal.science/hal-03738298/document">preprint</a>]<br>
 
 <h3>PhD Thesis</h3>
 - **Proximal decomposition methods for optimization problems with structure**\
