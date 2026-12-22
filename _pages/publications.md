@@ -16,7 +16,7 @@ nav_order: 2
   }
 </style>
 
-### <u>Model-based optimisation and bundle methods</u>
+#### <u>Model-based optimisation and bundle methods</u>
 
 <ul>
   <li style="list-style-type: '[JOTA] ';">
