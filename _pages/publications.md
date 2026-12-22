@@ -16,7 +16,7 @@ nav_order: 2
   }
 </style>
 
-#### Nonconvex proximal splitting methods
+#### <u>Nonconvex proximal splitting methods</u>
 
 - **Splitting methods for nonconvex optimization in the absence of smoothness and weak convexity**\
   <u>Felipe Atenas</u> and Mikhail Solodov\
@@ -43,7 +43,7 @@ nav_order: 2
     <i>Computational Optimization and Applications</i> 90, 881–910, 2025<br>
     [<a href="https://doi.org/10.1007/s10589-024-00646-9">publication</a>] [<a href="https://arxiv.org/abs/2303.16394">preprint</a>]<br>
 
-#### Convex proximal splitting/Monotone operator splitting
+#### <u>Convex proximal splitting/Monotone operator splitting</u>
 
 - **Primal-dual line search for splitting algorithms beyond Lipschitz continuity**\
   <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán\
@@ -75,7 +75,7 @@ nav_order: 2
     <i>Journal of Global Optimization</i>, 2025<br>
     [<a href="https://doi.org/10.1007/s10898-025-01544-y">publication</a>] [<a href="https://arxiv.org/abs/2410.15583">preprint</a>]<br>
 
-### Model-based optimisation methods
+### <u>Model-based optimisation methods</u>
 
 - <strong>Weak convexity and approximate subdifferentials</strong><br>
    Wim van Ackooij, <u>Felipe Atenas</u>, and Claudia Sagastizábal<br>
@@ -92,12 +92,12 @@ nav_order: 2
     <i>Journal of Convex Analysis</i>, 30(2), 453-479, 2023<br>
     [<a href="https://www.heldermann.de/JCA/JCA30/JCA302/jca30027.htm">publication</a>] [<a href="https://hal.science/hal-03738298/document">preprint</a>]<br>
 
-<h3>PhD Thesis</h3>
+<h3><u>PhD Thesis</u></h3>
 - **Proximal decomposition methods for optimization problems with structure**\
   <u>Felipe Atenas</u>, 2023\
   [<a href="https://hdl.handle.net/20.500.12733/14634">thesis</a>]
 
-### Technical reports
+### <u>Technical reports</u>
 - **Impact of demand response programs in unit-commitment problems in energy optimization**\
   Caio Costa de Barros Pimentel Luke, Danielle Freitas, <u>Felipe Atenas</u>, Luigi Viola, Tiago Lino Bello, Claudia Sagastizábal, Juan Pablo Luna, André Luiz Diniz,    Carlos Henrique Sabóia, and Luı́s Fernando Cerqueira. *Mathematics in Industry Reports*, 2021\
   [<a href="https://www.cambridge.org/engage/miir/article-details/6114f74845805dcab985f079">report</a>]
