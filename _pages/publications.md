@@ -28,6 +28,11 @@ nav_order: 2
   Optimization Online preprint, 2026\
   [<a href="https://optimization-online.org/?p=36058">preprint</a>]
 
+- **Lower- and upper-C2 integrands: a structured class of functions for stochastic nonconvex optimization**\
+  <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén\
+  arXiv preprint arXiv:2610.37629, 2026\
+  [<a href="https://arxiv.org/abs/2610.37629v1">preprint</a>]
+
 - **Splitting methods for nonconvex optimisation: convergence and saddle point avoidance through shadow sequences**
   <u>Felipe Atenas</u>\
   *arXiv preprint* arXiv:2512.20433, 2025\
@@ -43,7 +48,7 @@ nav_order: 2
     <i>Computational Optimization and Applications</i> 90, 881–910, 2025<br>
     [<a href="https://doi.org/10.1007/s10589-024-00646-9">publication</a>] [<a href="https://arxiv.org/abs/2303.16394">preprint</a>]<br>
 
-#### <u>Convex proximal splitting/Monotone operator splitting</u>
+#### <u>Convex proximal splitting/Maximal monotone operator splitting methods</u>
 
 - **Primal-dual line search for splitting algorithms beyond Lipschitz continuity**\
   <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán\
