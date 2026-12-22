@@ -111,21 +111,21 @@ nav_order: 2
 ### <u>Model-based optimisation methods</u>
 
 <ul>
-  <li style="list-style-type: '[Journal] ';">
+  <li style="list-style-type: '[JOTA] ';">
     <strong>Weak convexity and approximate subdifferentials</strong><br>
     Wim van Ackooij, <u>Felipe Atenas</u>, and Claudia Sagastizábal<br>
     <em>Journal of Optimization Theory and Applications</em> 203, 1686–1709, 2024<br>
     [<a href="https://doi.org/10.1007/s10957-024-02551-x">publication</a>] [<a href="https://optimization-online.org/?p=25318">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[Journal] ';">
+  <li style="list-style-type: '[SIOPT] ';">
     <strong>A unified analysis of descent sequences in weakly convex optimization, including convergence rates for bundle methods</strong><br>
     <u>Felipe Atenas</u>, Claudia Sagastizábal, Paulo JS Silva, and Mikhail Solodov<br>
     <em>SIAM Journal on Optimization</em> 33(1), 89-115, 2023<br>
     [<a href="https://doi.org/10.1137/21M1465445">publication</a>] [<a href="https://optimization-online.org/?p=18426">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[Journal] ';">
+  <li style="list-style-type: '[JCA] ';">
     <strong>A bundle-like progressive hedging algorithm</strong><br>
     <u>Felipe Atenas</u> and Claudia Sagastizábal<br>
     <em>Journal of Convex Analysis</em>, 30(2), 453-479, 2023<br>
