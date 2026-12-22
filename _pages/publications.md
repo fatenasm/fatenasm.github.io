@@ -16,55 +16,56 @@ nav_order: 2
   }
 </style>
 
-### Preprints
+#### Nonconvex proximal splitting methods
 
-#### 2026
 - **Splitting methods for nonconvex optimization in the absence of smoothness and weak convexity**\
   <u>Felipe Atenas</u> and Mikhail Solodov\
   *arXiv preprint* arXiv:2611.35197, 2026\
   [<a href="https://arxiv.org/abs/2611.35197">preprint</a>]
-
-- **Primal-dual line search for splitting algorithms beyond Lipschitz continuity**\
-  <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán\
-  *arXiv preprint* arXiv:2611.37894, 2026\
-  [<a href="https://arxiv.org/abs/2611.37894">preprint</a>]
 
 - **A line search proximal subgradient method for nonconvex stochastic optimization**\
   <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén\
   Optimization Online preprint, 2026\
   [<a href="https://optimization-online.org/?p=36058">preprint</a>]
 
-- **Primal-dual forward-reflected splitting with linesearch for distributed min-max problems under local Lipschitz smoothness**\
-  <u>Felipe Atenas</u>, Minh N. Dao, Matthew K. Tam, and David Torregrosa-Belén\
-  *arXiv preprint* arXiv:2610.23518, 2026\
-  [<a href="https://doi.org/10.48550/arXiv.2610.23518">preprint</a>]
-
-#### 2025
-
 - **Splitting methods for nonconvex optimisation: convergence and saddle point avoidance through shadow sequences**
   <u>Felipe Atenas</u>\
   *arXiv preprint* arXiv:2512.20433, 2025\
   [<a href="https://doi.org/10.48550/arXiv.2512.20433">preprint</a>]
+
+- <strong>A relaxed version of Ryu’s three-operator splitting method for structured nonconvex optimization</strong><br>
+   Jan Harold Alcantara and <u>Felipe Atenas</u><br>
+    <i>MATRIX Annals</i>, 2026<br>
+    [<a href="https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2025/2025_Lindstrom/Alcantara.pdf">pre-publication</a>] [<a href="https://arxiv.org/abs/2504.07364">preprint</a>]
+
+#### Convex proximal splitting/Monotone operator splitting
+
+- **Primal-dual line search for splitting algorithms beyond Lipschitz continuity**\
+  <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán\
+  *arXiv preprint* arXiv:2611.37894, 2026\
+  [<a href="https://arxiv.org/abs/2611.37894">preprint</a>]
+
+- **Primal-dual forward-reflected splitting with linesearch for distributed min-max problems under local Lipschitz smoothness**\
+  <u>Felipe Atenas</u>, Minh N. Dao, Matthew K. Tam, and David Torregrosa-Belén\
+  *arXiv preprint* arXiv:2610.23518, 2026\
+  [<a href="https://doi.org/10.48550/arXiv.2610.23518">preprint</a>]
 
 - **Linear convergence of relocated fixed-point iterations**\
   <u>Felipe Atenas</u>, Farhana Ahmed Simi, and Matthew K Tam\
   *arXiv preprint* arXiv:2512.12954, 2025\
   [<a href="https://arxiv.org/abs/2512.12954">preprint</a>]
 
-### Accepted for publication
-
 - **Variable stepsize distributed forward-backward splitting methods as relocated fixed-point iterations**\
   <u>Felipe Atenas</u>, Minh N Dao, and Matthew K Tam\
-  *arXiv preprint* arXiv:2601.15531, 2026 (accepted in OJMO)\
+  *arXiv preprint* arXiv:2601.15531, 2026 (accepted for publication in OJMO)\
   [<a href="https://arxiv.org/abs/2601.15531">preprint</a>]
+
+### Model-based optimisation methods
 
 ### Publications
 
 <ol reversed class="double-spaced-list">
-  <li><strong>A relaxed version of Ryu’s three-operator splitting method for structured nonconvex optimization</strong><br>
-   Jan Harold Alcantara and <u>Felipe Atenas</u><br>
-    <i>MATRIX Annals</i>, 2026<br>
-    [<a href="https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2025/2025_Lindstrom/Alcantara.pdf">pre-publication</a>] [<a href="https://arxiv.org/abs/2504.07364">preprint</a>] </li>
+  <li> </li>
   <li><strong>Relocated fixed-point iterations with applications to variable stepsize resolvent splitting</strong><br>
    <u>Felipe Atenas</u>, Heinz H Bauschke, Minh N Dao, and Matthew K Tam<br>
     <i>SIAM Journal on Optimization</i>, 36(3), 1297-1325, 2026<br>
