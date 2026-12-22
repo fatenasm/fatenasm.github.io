@@ -18,10 +18,12 @@ nav_order: 2
 
 #### <u>Nonconvex proximal splitting methods</u>
 
-- **Splitting methods for nonconvex optimization in the absence of smoothness and weak convexity**\
+<ul>
+  <li style="list-style-type: '[arXiv] ';">**Splitting methods for nonconvex optimization in the absence of smoothness and weak convexity**\
   <u>Felipe Atenas</u> and Mikhail Solodov\
   *arXiv preprint* arXiv:2611.35197, 2026\
-  [<a href="https://arxiv.org/abs/2611.35197">preprint</a>]
+  [<a href="https://arxiv.org/abs/2611.35197">preprint</a>]</li>
+</ul>
 
 - **A line search proximal subgradient method for nonconvex stochastic optimization**\
   <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén\
