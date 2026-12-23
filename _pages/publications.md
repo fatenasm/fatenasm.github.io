@@ -77,7 +77,7 @@ nav_order: 2
 
 #### <u>Maximally monotone operator splitting/Convex proximal splitting methods</u>
 
-<ul>
+<ul class="pub-list">
   <li data-label="arXiv">
     <strong>Primal-dual line search for splitting algorithms beyond Lipschitz continuity</strong><br>
     <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán<br>
