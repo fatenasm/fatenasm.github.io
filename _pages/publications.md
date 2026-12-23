@@ -41,12 +41,14 @@ nav_order: 2
     line-height: 1.4;
     white-space: nowrap;
   }
-
   /* arXiv preprints: light pink background, dark pink text & border */
   .pub-list li[data-label="arXiv"]::before {
     border-color: #ad1457;
     background-color: #fce4ec;
     color: #ad1457;
+  }
+  h4 {
+    margin-bottom: 1.5em; /* adjust to 1em, 20px, etc. */
   }
 </style>
 
@@ -123,43 +125,43 @@ nav_order: 2
 
 #### <u>Nonconvex proximal splitting methods</u>
 
-<ul>
-  <li style="list-style-type: '[arXiv] ';">
+<ul class="pub-list">
+  <li data-label="arXiv">
     <strong>Splitting methods for nonconvex optimization in the absence of smoothness and weak convexity</strong><br>
     <u>Felipe Atenas</u> and Mikhail Solodov<br>
     <em>arXiv preprint</em> arXiv:2611.35197, 2026<br>
     [<a href="https://arxiv.org/abs/2611.35197">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[OO] ';">
+  <li data-label="arXiv">
     <strong>A line search proximal subgradient method for nonconvex stochastic optimization</strong><br>
     <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén<br>
     <em>Optimization Online preprint</em>, 2026<br>
     [<a href="https://optimization-online.org/?p=36058">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[arXiv] ';">
+  <li data-label="arXiv">
     <strong>Lower- and upper-C2 integrands: a structured class of functions for stochastic nonconvex optimization</strong><br>
     <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén<br>
     <em>arXiv preprint</em> arXiv:2610.37629, 2026<br>
     [<a href="https://arxiv.org/abs/2610.37629v1">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[arXiv] ';">
+  <li data-label="arXiv">
     <strong>Splitting methods for nonconvex optimisation: convergence and saddle point avoidance through shadow sequences</strong><br>
     <u>Felipe Atenas</u><br>
     <em>arXiv preprint</em> arXiv:2512.20433, 2025<br>
     [<a href="https://doi.org/10.48550/arXiv.2512.20433">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[MATRIX] ';">
+  <li data-label="MATRIX">
     <strong>A relaxed version of Ryu’s three-operator splitting method for structured nonconvex optimization</strong><br>
     Jan Harold Alcantara and <u>Felipe Atenas</u><br>
     <em>MATRIX Annals</em>, 2026<br>
     [<a href="https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2025/2025_Lindstrom/Alcantara.pdf">pre-publication</a>] [<a href="https://arxiv.org/abs/2504.07364">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[COAP] ';">
+  <li data-label="COAP">
     <strong>Understanding the Douglas–Rachford splitting method through the lenses of Moreau-type envelopes</strong><br>
     <u>Felipe Atenas</u><br>
     <em>Computational Optimization and Applications</em> 90, 881–910, 2025<br>
