@@ -8,7 +8,7 @@ nav_order: 6
 calendar: false
 ---
 
-At Universidad Técnica Federico Santa María (Valparaiso, Chile), I am currently lecturing the following subject:
+At Universidad Técnica Federico Santa María (Valparaiso, Chile), I lectured the following subject:
 - [MAT279 Optimización No Lineal](https://matematica.usm.cl/wp-content/uploads/2018/09/MAT-279-Optimización-No-Lineal.pdf) - Semester 2, 2026
 
 At the University of Melbourne (Australia), I lectured the following subjects:
