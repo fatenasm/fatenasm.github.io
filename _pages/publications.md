@@ -52,7 +52,7 @@ nav_order: 2
   }
 </style>
 
-#### <u>Model-based optimisation and bundle methods</u>
+#### <u>Model-based and bundle methods</u>
 
 <ul class="pub-list">
   <li data-label="JOTA">
@@ -77,7 +77,7 @@ nav_order: 2
   </li>
 </ul>
 
-#### <u>Maximally monotone operator splitting/Convex proximal splitting methods</u>
+#### <u>Maximally monotone operator splitting methods</u>
 
 <ul class="pub-list">
   <li data-label="arXiv">
@@ -85,13 +85,6 @@ nav_order: 2
     <u>Felipe Atenas</u>, Luis Briceño-Arias, Patricio Guerrero, and Fernando Roldán<br>
     <em>arXiv preprint</em> arXiv:2611.37894, 2026<br>
     [<a href="https://arxiv.org/abs/2611.37894">preprint</a>]
-  </li>
-
-  <li data-label="arXiv">
-    <strong>Primal-dual forward-reflected splitting with linesearch for distributed min-max problems under local Lipschitz smoothness</strong><br>
-    <u>Felipe Atenas</u>, Minh N. Dao, Matthew K. Tam, and David Torregrosa-Belén<br>
-    <em>arXiv preprint</em> arXiv:2610.23518, 2026<br>
-    [<a href="https://doi.org/10.48550/arXiv.2610.23518">preprint</a>]
   </li>
 
   <li data-label="arXiv">
@@ -114,6 +107,17 @@ nav_order: 2
     <em>SIAM Journal on Optimization</em>, 36(3), 1297-1325, 2026<br>
     [<a href="https://doi.org/10.1137/25M1776810">publication</a>] [<a href="https://epubs.siam.org/eprint/K2YAHQPJPRXFSZAQUGWD/full">ePrint (free access)</a>] [<a href="https://doi.org/10.48550/arXiv.2507.07428">preprint</a>]
   </li>
+</ul>
+
+#### <u>Distributed optimisation methods</u>
+
+<ul class="pub-list">
+  <li data-label="arXiv">
+    <strong>Primal-dual forward-reflected splitting with linesearch for distributed min-max problems under local Lipschitz smoothness</strong><br>
+    <u>Felipe Atenas</u>, Minh N. Dao, Matthew K. Tam, and David Torregrosa-Belén<br>
+    <em>arXiv preprint</em> arXiv:2610.23518, 2026<br>
+    [<a href="https://doi.org/10.48550/arXiv.2610.23518">preprint</a>]
+  </li>
 
   <li data-label="JOGO">
     <strong>A distributed proximal splitting method with linesearch for locally Lipschitz gradients</strong><br>
@@ -131,20 +135,6 @@ nav_order: 2
     <u>Felipe Atenas</u> and Mikhail Solodov<br>
     <em>arXiv preprint</em> arXiv:2611.35197, 2026<br>
     [<a href="https://arxiv.org/abs/2611.35197">preprint</a>]
-  </li>
-
-  <li data-label="arXiv">
-    <strong>A line search proximal subgradient method for nonconvex stochastic optimization</strong><br>
-    <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén<br>
-    <em>Optimization Online preprint</em>, 2026<br>
-    [<a href="https://optimization-online.org/?p=36058">preprint</a>]
-  </li>
-
-  <li data-label="arXiv">
-    <strong>Lower- and upper-C2 integrands: a structured class of functions for stochastic nonconvex optimization</strong><br>
-    <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén<br>
-    <em>arXiv preprint</em> arXiv:2610.37629, 2026<br>
-    [<a href="https://arxiv.org/abs/2610.37629v1">preprint</a>]
   </li>
 
   <li data-label="arXiv">
@@ -166,6 +156,23 @@ nav_order: 2
     <u>Felipe Atenas</u><br>
     <em>Computational Optimization and Applications</em> 90, 881–910, 2025<br>
     [<a href="https://doi.org/10.1007/s10589-024-00646-9">publication</a>] [<a href="https://arxiv.org/abs/2303.16394">preprint</a>]
+  </li>
+</ul>
+
+#### <u>Stochastic nonconvex proximal optimisation</u>
+
+<ul class="pub-list">
+  <li data-label="arXiv">
+    <strong>A line search proximal subgradient method for nonconvex stochastic optimization</strong><br>
+    <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén<br>
+    <em>Optimization Online preprint</em>, 2026<br>
+    [<a href="https://optimization-online.org/?p=36058">preprint</a>]
+  </li>
+  <li data-label="arXiv">
+    <strong>Lower- and upper-C2 integrands: a structured class of functions for stochastic nonconvex optimization</strong><br>
+    <u>Felipe Atenas</u>, Alejandro Jofré, Pedro Pérez-Aros, and David Torregrosa-Belén<br>
+    <em>arXiv preprint</em> arXiv:2610.37629, 2026<br>
+    [<a href="https://arxiv.org/abs/2610.37629v1">preprint</a>]
   </li>
 </ul>
 
