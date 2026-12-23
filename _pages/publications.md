@@ -48,7 +48,7 @@ nav_order: 2
     color: #ad1457;
   }
   h4 {
-    margin-bottom: 1.5em; /* adjust to 1em, 20px, etc. */
+    margin-bottom: 1em; /* adjust to 1em, 20px, etc. */
   }
 </style>
 
