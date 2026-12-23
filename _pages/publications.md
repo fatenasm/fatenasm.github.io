@@ -14,26 +14,58 @@ nav_order: 2
   .double-spaced-list li:last-child {
     margin-bottom: 0; /* Prevents extra spacing at the bottom of the list */
   }
+  .pub-list {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .pub-list li {
+    position: relative;
+    padding-left: 85px; /* adjust if you use wider labels */
+    margin-bottom: 1.2em;
+  }
+
+  .pub-list li::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    padding: 1px 6px;
+    border: 1px solid #333;
+    border-radius: 4px;      /* set to 0 for sharp corners */
+    background-color: #f6f8fa;
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  /* Color-code override for arXiv preprints */
+  .pub-list li[data-label="arXiv"]::before {
+    border-color: #b31b1b;
+    color: #b31b1b;
+    background-color: #fdf2f2;
+  }
 </style>
 
 #### <u>Model-based optimisation and bundle methods</u>
 
-<ul>
-  <li style="list-style-type: '[JOTA] ';">
+<ul class="pub-list">
+  <li data-label="JOTA">
     <strong>Weak convexity and approximate subdifferentials</strong><br>
     Wim van Ackooij, <u>Felipe Atenas</u>, and Claudia Sagastizábal<br>
     <em>Journal of Optimization Theory and Applications</em> 203, 1686–1709, 2024<br>
     [<a href="https://doi.org/10.1007/s10957-024-02551-x">publication</a>] [<a href="https://optimization-online.org/?p=25318">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[SIOPT] ';">
+  <li data-label="SIOPT">
     <strong>A unified analysis of descent sequences in weakly convex optimization, including convergence rates for bundle methods</strong><br>
     <u>Felipe Atenas</u>, Claudia Sagastizábal, Paulo JS Silva, and Mikhail Solodov<br>
     <em>SIAM Journal on Optimization</em> 33(1), 89-115, 2023<br>
     [<a href="https://doi.org/10.1137/21M1465445">publication</a>] [<a href="https://optimization-online.org/?p=18426">preprint</a>]
   </li>
 
-  <li style="list-style-type: '[JCA] ';">
+  <li data-label="JCA">
     <strong>A bundle-like progressive hedging algorithm</strong><br>
     <u>Felipe Atenas</u> and Claudia Sagastizábal<br>
     <em>Journal of Convex Analysis</em>, 30(2), 453-479, 2023<br>
