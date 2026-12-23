@@ -1,5 +1,12 @@
 # Contributed and seminar talks
 
+**Proximal splitting methods in nonconvex optimisation do not need smoothness** [paper](https://arxiv.org/abs/2611.35197)
+- XCIV SOMACHI - Pontificia Universidad Católica, Chile - December 2026
+
+**Proximal splitting methods avoid strict saddle points of weakly convex problems** [slides](https://drive.google.com/file/d/1cgEAnRfFbPdGDaIbu7e7l3aKF4iIjAsi/view?usp=sharing)
+- WOA 2026 - Universidad de Concepción, Chile - December 2026
+- ISMP 2024 - Montreal, Canada - July 2024
+
 **Relocated fixed-point iteration and distributed splitting methods** [slides](https://drive.google.com/file/d/1gSfmYoKISq1eXPB3kNWJAtze8Ke0mjFR/view?usp=sharing)
 - Latin American Workshop on Optimization and Control (LAWOC) 2026 - Fundação Getulio Vargas, Rio De Janeiro, Brazil - July 2026
 - Annual Meeting of the Australian Mathematical Society 2025 - La Trobe University, Melbourne, Australia - December 2025
@@ -23,9 +30,6 @@
 **Variational analysis for weakly convex optimisation: theory and algorithms** [slides](https://drive.google.com/file/d/1jbAejPW2Lr3wuScYfJnzjyh4pfHXr1o0/view?usp=sharing)
 - WOMBAT 2024 - University of Sydney, Australia - December 2024
 - Optimisation Seminar - University of Melbourne, Australia - November 2023
-
-**Proximal splitting methods avoid strict saddle points of weakly convex problems** [slides](https://drive.google.com/file/d/1plfr-82Tvbcd3OxL-F8WFdfFn6nM1ivs/view?usp=sharing)
-- ISMP 2024 - Montreal, Canada - July 2024
 
 **Why optimisation methods find the solutions we want?** [slides](https://drive.google.com/file/d/1qFiidGjWBAUD-3wC9CrzgfsJAX6TF_Bw/view?usp=sharing)
 - Early Career Research Summit 2024 - University of Melbourne, Australia - February 2024
